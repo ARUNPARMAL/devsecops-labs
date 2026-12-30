@@ -1,6 +1,6 @@
 # Step 1: Secure AWS account baseline
 
-> Date: YYYY-MM-DD · Time spent: ~Xh · Cost: $0
+> Date: 2026-12-30 · Time spent: 20 minutes · Cost: $0
 
 ## 1. Goal
 Set up a fresh AWS account safely before building anything in it: lock the root user, work through a least-privilege user, and get warned before any bill.
@@ -30,4 +30,4 @@ _Screenshots in `images/` with account IDs blurred._
 - Billing → Budgets shows the alert.
 
 ## 5. What broke / what I'd do differently
-_Fill in._
+NOTE: if the card is new then international transaction has to be enabled while creating this account otherwise it will block the transaction. 
