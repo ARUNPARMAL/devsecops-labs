@@ -1,0 +1,17 @@
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
+# Secrets and local config
+.env
+.env.*
+*.pem
+*.key
+credentials
+.aws/
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
